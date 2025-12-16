@@ -1,0 +1,1 @@
+# makine-renmesi-ile-kredi-kart-sahtekarl-tespiti-
